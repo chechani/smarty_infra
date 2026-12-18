@@ -1,0 +1,93 @@
+{
+  "actions": [],
+  "autoname": "hash",
+  "creation": "2026-12-18 18:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "batch",
+    "staged_member",
+    "action",
+    "operator_user",
+    "logged_at",
+    "target_doctype",
+    "target_name",
+    "details"
+  ],
+  "fields": [
+    {
+      "fieldname": "batch",
+      "fieldtype": "Link",
+      "in_list_view": 1,
+      "label": "Batch",
+      "options": "Group Import Batch",
+      "reqd": 1
+    },
+    {
+      "fieldname": "staged_member",
+      "fieldtype": "Link",
+      "label": "Staged Member",
+      "options": "Staged Group Member"
+    },
+    {
+      "fieldname": "action",
+      "fieldtype": "Select",
+      "in_list_view": 1,
+      "label": "Action",
+      "options": "Preview\nStage\nApprove\nCreate\nLink\nSkip\nRetry\nError",
+      "reqd": 1
+    },
+    {
+      "fieldname": "operator_user",
+      "fieldtype": "Link",
+      "in_list_view": 1,
+      "label": "Operator User",
+      "options": "User",
+      "reqd": 1
+    },
+    {
+      "fieldname": "logged_at",
+      "fieldtype": "Datetime",
+      "in_list_view": 1,
+      "label": "Logged At",
+      "reqd": 1
+    },
+    {
+      "fieldname": "target_doctype",
+      "fieldtype": "Data",
+      "label": "Target DocType"
+    },
+    {
+      "fieldname": "target_name",
+      "fieldtype": "Data",
+      "label": "Target Name"
+    },
+    {
+      "fieldname": "details",
+      "fieldtype": "Small Text",
+      "label": "Details"
+    }
+  ],
+  "links": [],
+  "modified": "2026-12-18 18:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Smarty Group Manager",
+  "name": "Import Audit Log",
+  "naming_rule": "Random",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "System Manager",
+      "share": 1
+    }
+  ],
+  "sort_field": "creation",
+  "sort_order": "DESC",
+  "states": []
+}

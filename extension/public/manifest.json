@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Smarty Group Contact Manager",
+  "version": "1.0.0",
+  "description": "Capture, review, and export an authorised WhatsApp group member directory or local CSV/paste roster to Excel and CSV.",
+  "permissions": ["activeTab", "scripting", "sidePanel"],
+  "action": {
+    "default_title": "Open Smarty Group Contact Manager"
+  },
+  "background": {
+    "service_worker": "worker.js",
+    "type": "module"
+  },
+  "side_panel": {
+    "default_path": "panel.html"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; connect-src 'none'"
+  }
+}

@@ -1,0 +1,16 @@
+node_modules/
+dist/
+release/
+coverage/
+test-results/
+playwright-report/
+blob-report/
+smarty_group_manager/public/frontend/*
+!smarty_group_manager/public/frontend/.gitkeep
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+*.local
+.DS_Store
+Thumbs.db

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smarty Group Contact Manager</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      window.csrf_token = "{{ csrf_token }}";
+      window.sgcm_boot = {
+        siteName: "{{ site_name }}",
+        currentUser: "{{ current_user }}"
+      };
+    </script>
+    <!-- Built frontend assets will be injected here by frontend/vite.config.ts -->
+  </body>
+</html>

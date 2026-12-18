@@ -1,0 +1,125 @@
+:root {
+  color-scheme: light;
+  --bg: #f4f5f6;
+  --surface: #ffffff;
+  --border: #d1d8dd;
+  --text: #1f272e;
+  --muted: #525f6a;
+  --primary: #171717;
+  --accent: #0070f3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.sgcm-page {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.sgcm-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.sgcm-topbar-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.sgcm-topbar-subtitle {
+  margin: 2px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.sgcm-topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sgcm-badge {
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: #edf2f7;
+  font-size: 12px;
+}
+
+.sgcm-tabs {
+  display: flex;
+  gap: 8px;
+  margin: 16px 0;
+}
+
+.sgcm-tab {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.sgcm-tab.active {
+  background: var(--primary);
+  color: #ffffff;
+  border-color: var(--primary);
+}
+
+.sgcm-panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.sgcm-panel h2 {
+  margin: 0 0 8px;
+  font-size: 16px;
+}
+
+.sgcm-muted {
+  margin: 0 0 12px;
+  color: var(--muted);
+}
+
+.sgcm-notice {
+  margin: 0;
+  padding: 12px;
+  border-radius: 6px;
+  background: #edf2f7;
+}
+
+.sgcm-btn-secondary {
+  border-radius: 6px;
+  padding: 7px 12px;
+  font-size: 13px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  cursor: pointer;
+}
+
+button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}

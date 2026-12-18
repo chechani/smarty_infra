@@ -1,0 +1,45 @@
+{
+  "name": "smarty-group-contact-manager",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Frappe app (smarty_group_manager), React frontend SPA, and companion Chrome MV3 extension for Smarty Software Pvt. Ltd.",
+  "type": "module",
+  "scripts": {
+    "dev:frontend": "vite --config frontend/vite.config.ts",
+    "dev:extension": "vite build --watch",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint shared frontend extension scripts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "build:frontend": "vite build --config frontend/vite.config.ts",
+    "build:extension": "vite build",
+    "build": "npm run build:frontend && npm run build:extension",
+    "test:e2e": "playwright test",
+    "package": "node scripts/package.mjs",
+    "generate:fixtures": "node --experimental-strip-types extension/tests/fixtures/generate.ts"
+  },
+  "dependencies": {
+    "exceljs": "4.4.0",
+    "libphonenumber-js": "1.12.9",
+    "papaparse": "5.5.3",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.29.0",
+    "@playwright/test": "1.53.1",
+    "@types/chrome": "0.1.33",
+    "@types/papaparse": "5.3.16",
+    "@types/react": "19.1.8",
+    "@types/react-dom": "19.1.6",
+    "@vitejs/plugin-react": "4.5.2",
+    "eslint": "9.29.0",
+    "eslint-plugin-react-hooks": "5.2.0",
+    "eslint-plugin-react-refresh": "5.2.0",
+    "jszip": "3.10.1",
+    "typescript": "5.8.3",
+    "typescript-eslint": "8.34.1",
+    "vite": "6.3.5",
+    "vitest": "3.2.4"
+  }
+}

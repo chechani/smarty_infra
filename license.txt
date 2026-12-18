@@ -1,0 +1,2 @@
+Copyright (c) 2026 Smarty Software Pvt. Ltd.
+Private internal software. All rights reserved.

@@ -1,0 +1,134 @@
+:root {
+  color-scheme: light;
+  --sgcm-bg: #f4f5f6;
+  --sgcm-surface: #ffffff;
+  --sgcm-border: #d1d8dd;
+  --sgcm-text: #1f272e;
+  --sgcm-muted: #525f6a;
+  --sgcm-primary: #171717;
+  --sgcm-primary-text: #ffffff;
+  --sgcm-accent: #0070f3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: var(--sgcm-bg);
+  color: var(--sgcm-text);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.sgcm-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-width: 340px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.sgcm-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px;
+  background: var(--sgcm-surface);
+  border-bottom: 1px solid var(--sgcm-border);
+}
+
+.sgcm-title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.sgcm-subtitle {
+  margin: 2px 0 0;
+  font-size: 12px;
+  color: var(--sgcm-muted);
+}
+
+.sgcm-main {
+  flex: 1;
+  padding: 12px;
+}
+
+.sgcm-card {
+  background: var(--sgcm-surface);
+  border: 1px solid var(--sgcm-border);
+  border-radius: 6px;
+  padding: 12px;
+}
+
+.sgcm-section-title {
+  margin: 0 0 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.sgcm-muted {
+  margin: 0 0 10px;
+  color: var(--sgcm-muted);
+  font-size: 12px;
+}
+
+.sgcm-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sgcm-btn-primary,
+.sgcm-btn-secondary {
+  border-radius: 5px;
+  padding: 8px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.sgcm-btn-primary {
+  background: var(--sgcm-primary);
+  color: var(--sgcm-primary-text);
+  border: 1px solid var(--sgcm-primary);
+}
+
+.sgcm-btn-secondary {
+  background: var(--sgcm-surface);
+  color: var(--sgcm-text);
+  border: 1px solid var(--sgcm-border);
+}
+
+button:focus-visible {
+  outline: 2px solid var(--sgcm-accent);
+  outline-offset: 2px;
+}
+
+.sgcm-status-note {
+  margin: 10px 0 0;
+  padding: 8px;
+  border-radius: 4px;
+  background: #edf2f7;
+  font-size: 12px;
+}
+
+.sgcm-footer {
+  position: sticky;
+  bottom: 0;
+  padding: 10px 12px;
+  background: var(--sgcm-surface);
+  border-top: 1px solid var(--sgcm-border);
+}

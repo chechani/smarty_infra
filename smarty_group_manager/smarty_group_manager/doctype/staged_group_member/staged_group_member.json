@@ -1,0 +1,184 @@
+{
+  "actions": [],
+  "autoname": "hash",
+  "creation": "2026-12-18 18:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "batch",
+    "row_id",
+    "idempotency_key",
+    "position",
+    "display_name",
+    "phone_shown",
+    "e164",
+    "column_break_classification",
+    "phone_state",
+    "role",
+    "is_self",
+    "saved_status",
+    "outreach_permission",
+    "section_break_resolution",
+    "proposed_action",
+    "staging_status",
+    "linked_record_doctype",
+    "linked_record_name",
+    "issue_flags",
+    "error_message"
+  ],
+  "fields": [
+    {
+      "fieldname": "batch",
+      "fieldtype": "Link",
+      "in_list_view": 1,
+      "label": "Batch",
+      "options": "Group Import Batch",
+      "reqd": 1,
+      "search_index": 1
+    },
+    {
+      "fieldname": "row_id",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "label": "Row ID",
+      "reqd": 1
+    },
+    {
+      "fieldname": "idempotency_key",
+      "fieldtype": "Data",
+      "label": "Idempotency Key",
+      "reqd": 1,
+      "unique": 1
+    },
+    {
+      "fieldname": "position",
+      "fieldtype": "Int",
+      "label": "Position"
+    },
+    {
+      "fieldname": "display_name",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "label": "Display Name"
+    },
+    {
+      "fieldname": "phone_shown",
+      "fieldtype": "Data",
+      "label": "Phone Shown"
+    },
+    {
+      "fieldname": "e164",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "label": "E.164",
+      "search_index": 1
+    },
+    {
+      "fieldname": "column_break_classification",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "phone_state",
+      "fieldtype": "Select",
+      "label": "Phone State",
+      "options": "valid\nmissing\ninvalid\nneeds_region",
+      "reqd": 1
+    },
+    {
+      "default": "unknown",
+      "fieldname": "role",
+      "fieldtype": "Select",
+      "label": "Role",
+      "options": "admin\nmember\nunknown",
+      "reqd": 1
+    },
+    {
+      "default": "0",
+      "fieldname": "is_self",
+      "fieldtype": "Check",
+      "label": "Is Self"
+    },
+    {
+      "default": "unknown",
+      "fieldname": "saved_status",
+      "fieldtype": "Select",
+      "label": "Saved Status",
+      "options": "saved\nunsaved\nunknown"
+    },
+    {
+      "default": "Unknown",
+      "fieldname": "outreach_permission",
+      "fieldtype": "Select",
+      "label": "Outreach Permission",
+      "options": "Unknown\nConfirmed\nOpted Out"
+    },
+    {
+      "fieldname": "section_break_resolution",
+      "fieldtype": "Section Break",
+      "label": "Staging Resolution"
+    },
+    {
+      "default": "Skip",
+      "fieldname": "proposed_action",
+      "fieldtype": "Select",
+      "in_list_view": 1,
+      "label": "Proposed Action",
+      "options": "Create\nLink existing\nConflict\nInvalid\nSkip",
+      "reqd": 1
+    },
+    {
+      "default": "Pending Approval",
+      "fieldname": "staging_status",
+      "fieldtype": "Select",
+      "in_list_view": 1,
+      "label": "Staging Status",
+      "options": "Pending Approval\nApproved\nProcessed\nFailed\nSkipped",
+      "reqd": 1
+    },
+    {
+      "fieldname": "linked_record_doctype",
+      "fieldtype": "Data",
+      "label": "Linked Record DocType"
+    },
+    {
+      "fieldname": "linked_record_name",
+      "fieldtype": "Data",
+      "label": "Linked Record Name"
+    },
+    {
+      "fieldname": "issue_flags",
+      "fieldtype": "Small Text",
+      "label": "Issue Flags"
+    },
+    {
+      "fieldname": "error_message",
+      "fieldtype": "Small Text",
+      "label": "Error Message"
+    }
+  ],
+  "links": [],
+  "modified": "2026-12-18 18:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Smarty Group Manager",
+  "name": "Staged Group Member",
+  "naming_rule": "Random",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "System Manager",
+      "share": 1,
+      "write": 1
+    }
+  ],
+  "sort_field": "creation",
+  "sort_order": "ASC",
+  "states": [],
+  "track_changes": 1
+}

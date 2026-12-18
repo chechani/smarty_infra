@@ -1,0 +1,160 @@
+{
+  "actions": [],
+  "autoname": "field:batch_id",
+  "creation": "2026-12-18 18:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "batch_id",
+    "group_label",
+    "purpose",
+    "source_type",
+    "coverage_state",
+    "status",
+    "column_break_meta",
+    "expected_total",
+    "observed_count",
+    "distinct_valid_numbers",
+    "missing_phone_count",
+    "invalid_phone_count",
+    "unresolved_conflict_count",
+    "section_break_provenance",
+    "extracted_at",
+    "adapter_version",
+    "authorised_confirmed",
+    "notes"
+  ],
+  "fields": [
+    {
+      "fieldname": "batch_id",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "label": "Batch ID",
+      "reqd": 1,
+      "unique": 1
+    },
+    {
+      "fieldname": "group_label",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "label": "Group Label",
+      "reqd": 1
+    },
+    {
+      "fieldname": "purpose",
+      "fieldtype": "Data",
+      "label": "Purpose",
+      "reqd": 1
+    },
+    {
+      "fieldname": "source_type",
+      "fieldtype": "Select",
+      "in_list_view": 1,
+      "label": "Source Type",
+      "options": "visible_list\ncsv\npaste\nxlsx",
+      "reqd": 1
+    },
+    {
+      "fieldname": "coverage_state",
+      "fieldtype": "Select",
+      "in_list_view": 1,
+      "label": "Coverage State",
+      "options": "RECONCILED\nPARTIAL\nUNKNOWN\nINCONSISTENT",
+      "reqd": 1
+    },
+    {
+      "default": "Staged",
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "in_list_view": 1,
+      "label": "Status",
+      "options": "Staged\nApproved\nPartially Imported\nCompleted\nCancelled",
+      "reqd": 1
+    },
+    {
+      "fieldname": "column_break_meta",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "expected_total",
+      "fieldtype": "Int",
+      "label": "Expected Total"
+    },
+    {
+      "fieldname": "observed_count",
+      "fieldtype": "Int",
+      "label": "Observed Count"
+    },
+    {
+      "fieldname": "distinct_valid_numbers",
+      "fieldtype": "Int",
+      "label": "Distinct Valid Numbers"
+    },
+    {
+      "fieldname": "missing_phone_count",
+      "fieldtype": "Int",
+      "label": "Missing Phone Count"
+    },
+    {
+      "fieldname": "invalid_phone_count",
+      "fieldtype": "Int",
+      "label": "Invalid Phone Count"
+    },
+    {
+      "fieldname": "unresolved_conflict_count",
+      "fieldtype": "Int",
+      "label": "Unresolved Conflict Count"
+    },
+    {
+      "fieldname": "section_break_provenance",
+      "fieldtype": "Section Break",
+      "label": "Provenance"
+    },
+    {
+      "fieldname": "extracted_at",
+      "fieldtype": "Data",
+      "label": "Extracted At (ISO-8601)"
+    },
+    {
+      "fieldname": "adapter_version",
+      "fieldtype": "Data",
+      "label": "Adapter Version"
+    },
+    {
+      "default": "0",
+      "fieldname": "authorised_confirmed",
+      "fieldtype": "Check",
+      "label": "Authorised Use Confirmed"
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Small Text",
+      "label": "Notes"
+    }
+  ],
+  "links": [],
+  "modified": "2026-12-18 18:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Smarty Group Manager",
+  "name": "Group Import Batch",
+  "naming_rule": "By fieldname",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "System Manager",
+      "share": 1,
+      "write": 1
+    }
+  ],
+  "sort_field": "creation",
+  "sort_order": "DESC",
+  "states": [],
+  "track_changes": 1
+}
